@@ -30,7 +30,7 @@ Pelaaja 1(Joona Jäppinen aka.JJ)
 Abilities come with cooldowns
 1- Ananas miina (explosion)
 2- Yosh dash (damage dash to side)
-3- 
+3- Throw over
 
 Pelaaja 2 (EAvil)
 Abilities come with cooldowns
